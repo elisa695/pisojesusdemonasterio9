@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan de Venta Personalizado - Lara | Barrio Inmobiliaria</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display (Luxury Serif) & Montserrat (Elegant Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            fuchsia: '#dd116f',
+                            lime: '#a3c614', // Verde corporativo de Barrio Inmobiliaria
+                            cream: '#fdfbf7',
+                            darkcream: '#f5f0e6',
+                            gold: '#d4af37',
+                            charcoal: '#1a1a1a',
+                            muted: '#666666'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fdfbf7;
+            color: #1a1a1a;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .luxury-gradient {
+            background: linear-gradient(135deg, rgba(26,26,26,0.95) 0%, rgba(45,34,39,0.9) 100%);
+        }
+        .fuchsia-glow:hover {
+            box-shadow: 0 10px 30px -10px rgba(221, 17, 111, 0.4);
+        }
+        /* Card Shadow Effects */
+        .business-card-shadow {
+            box-shadow: 0 25px 50px -12px rgba(26, 26, 26, 0.25);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Top Luxury Header/Nav -->
+    <header class="w-full py-6 px-6 md:px-12 bg-brand-cream/90 backdrop-blur-md border-b border-brand-darkcream sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <!-- Barrio Inmobiliaria Logo -->
+            <div class="flex items-center space-x-3">
+                <div class="flex items-center">
+                    <span class="text-3xl font-extrabold text-brand-fuchsia font-sans tracking-tighter">B</span>
+                    <div class="border-l border-brand-charcoal/20 pl-3 ml-3">
+                        <span class="block text-lg font-bold tracking-widest text-brand-charcoal leading-none">BARRIO</span>
+                        <span class="block text-[10px] font-semibold text-brand-lime tracking-widest uppercase leading-none">INMOBILIARIA</span>
+                    </div>
+                </div>
+                <span class="text-[9px] uppercase tracking-widest text-brand-muted border-l border-brand-muted/30 pl-3 hidden sm:inline">DESDE 1997</span>
+            </div>
+            <!-- Contact Quick Link -->
+            <a href="#contacto" class="bg-brand-fuchsia text-white hover:bg-brand-fuchsia/90 transition-all duration-300 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider fuchsia-glow">
+                Aprobar Plan de Venta
+            </a>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO (Hiper-Personalizado con tu salón real) -->
+    <section class="relative min-h-[95vh] flex items-center justify-center bg-brand-charcoal overflow-hidden py-16 md:py-0">
+        <!-- Background Image with Elegant Dark Overlay (Using actual apartment image) -->
+        <div class="absolute inset-0 z-0">
+            <img src="image_82dce0.jpg" 
+                 alt="Salón abuhardillado de Lara en calle Jesús de Monasterio, Santander" 
+                 class="w-full h-full object-cover opacity-50 transition-transform duration-1000 hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-charcoal via-brand-charcoal/80 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Hero Text Content -->
+            <div class="lg:col-span-7 space-y-8">
+                <div class="inline-flex items-center space-x-2 bg-brand-fuchsia/20 border border-brand-fuchsia/40 px-4 py-2 rounded-full text-white">
+                    <span class="w-2 h-2 rounded-full bg-brand-fuchsia animate-pulse"></span>
+                    <span class="text-xs uppercase font-semibold tracking-wider text-white">Propuesta de Marketing Exclusiva</span>
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-serif text-white leading-tight font-light">
+                    <span class="font-bold text-brand-fuchsia">Lara</span>, así vamos a vender tu casa por un <span class="italic font-serif text-brand-cream border-b border-brand-fuchsia/40 pb-1">precio óptimo</span> de mercado.
+                </h1>
+
+                <p class="text-base sm:text-lg text-gray-200 font-light max-w-xl leading-relaxed">
+                    Diseñamos una estrategia de marketing de alto impacto emocional para tu extraordinario dúplex de 179 m² en la calle Jesús de Monasterio, 9 (Santander). Fusionamos fotografía de nivel editorial, la mayor red inmobiliaria de Cantabria y nuestro riguroso filtro de compradores calificados.
+                </p>
+
+                <!-- Key Property Pill Badges -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+                    <div class="bg-white/10 border border-white/20 p-4 rounded-xl backdrop-blur-md">
+                        <i data-lucide="layers" class="text-brand-fuchsia mb-1 w-5 h-5"></i>
+                        <span class="block text-xs text-gray-300 uppercase tracking-widest">Tipo</span>
+                        <span class="text-sm font-semibold text-white">Dúplex 179m²</span>
+                    </div>
+                    <div class="bg-white/10 border border-white/20 p-4 rounded-xl backdrop-blur-md">
+                        <i data-lucide="arrow-up-circle" class="text-brand-fuchsia mb-1 w-5 h-5"></i>
+                        <span class="block text-xs text-gray-300 uppercase tracking-widest">Planta</span>
+                        <span class="text-sm font-semibold text-white">5ª con Ascensor</span>
+                    </div>
+                    <div class="bg-white/10 border border-white/20 p-4 rounded-xl backdrop-blur-md">
+                        <i data-lucide="car" class="text-brand-fuchsia mb-1 w-5 h-5"></i>
+                        <span class="block text-xs text-gray-300 uppercase tracking-widest">Vehículo</span>
+                        <span class="text-sm font-semibold text-white">Garaje Incluido</span>
+                    </div>
+                    <div class="bg-white/10 border border-white/20 p-4 rounded-xl backdrop-blur-md">
+                        <i data-lucide="sparkles" class="text-brand-fuchsia mb-1 w-5 h-5"></i>
+                        <span class="block text-xs text-gray-300 uppercase tracking-widest">Estado</span>
+                        <span class="text-sm font-semibold text-white">Reformado</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a href="#valoracion" class="inline-flex justify-center items-center bg-brand-fuchsia text-white hover:bg-brand-fuchsia/95 px-8 py-4 rounded-xl font-semibold text-sm tracking-wider uppercase transition-all duration-300 fuchsia-glow group">
+                        Ver Valoración de Mercado
+                        <i data-lucide="arrow-right" class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#contacto" class="inline-flex justify-center items-center bg-transparent border border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-xl font-semibold text-sm tracking-wider uppercase transition-all duration-300">
+                        Contactar con Elisa
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Floating Visual Card: Showcases the actual beautiful city view -->
+            <div class="lg:col-span-5 bg-brand-cream rounded-2xl border border-brand-darkcream shadow-2xl overflow-hidden text-brand-charcoal">
+                <div class="relative h-48 sm:h-56 bg-brand-charcoal">
+                    <img src="image_82d9f9.jpg" 
+                         alt="Vistas al centro de Santander desde el balcón de Lara" 
+                         class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                    <span class="absolute top-4 left-4 bg-brand-fuchsia text-white py-1 px-3 rounded-full text-[10px] font-bold uppercase tracking-widest">
+                        Vistas Reales
+                    </span>
+                    <p class="absolute bottom-3 left-4 right-4 text-white text-xs font-medium leading-tight">
+                        La luz y amplitud inigualables del centro de Santander, directamente desde tu ventana.
+                    </p>
+                </div>
+                <div class="p-6 space-y-4">
+                    <h3 class="font-serif text-xl font-bold">Plan de Posicionamiento</h3>
+                    <div class="space-y-3 text-xs">
+                        <div class="flex justify-between items-center py-1 border-b border-brand-darkcream">
+                            <span class="uppercase tracking-widest text-brand-muted font-semibold">Ubicación</span>
+                            <span class="font-bold text-brand-charcoal text-right">Jesús de Monasterio, 9</span>
+                        </div>
+                        <div class="flex justify-between items-center py-1 border-b border-brand-darkcream">
+                            <span class="uppercase tracking-widest text-brand-muted font-semibold">Año Const.</span>
+                            <span class="font-bold text-brand-charcoal">1999 (Conservación Excelente)</span>
+                        </div>
+                        <div class="flex justify-between items-center py-1">
+                            <span class="uppercase tracking-widest text-brand-muted font-semibold">Exclusiva</span>
+                            <span class="text-brand-fuchsia font-bold">Barrio Inmobiliaria</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: MAPA COMPETITIVO (Table & Cards) -->
+    <section id="competencia" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-widest font-bold text-brand-fuchsia">Análisis de Mercado local</span>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-brand-charcoal">Mapa de Posicionamiento Competitivo</h2>
+                <p class="text-brand-muted font-light">
+                    Analizamos con rigor científico las últimas propiedades del entorno más cercano de Santander para que tu vivienda destaque y sea la opción preferente de compra.
+                </p>
+            </div>
+
+            <!-- Interactive Comparison Table (Desktop) -->
+            <div class="hidden md:block overflow-hidden rounded-2xl border border-brand-darkcream shadow-lg">
+                <table class="w-full text-left border-collapse bg-brand-cream">
+                    <thead>
+                        <tr class="bg-brand-charcoal text-white">
+                            <th class="p-6 text-sm font-semibold uppercase tracking-wider">Propiedad / Ubicación</th>
+                            <th class="p-6 text-sm font-semibold uppercase tracking-wider">Precio Publicado</th>
+                            <th class="p-6 text-sm font-semibold uppercase tracking-wider">Superficie / Tipo</th>
+                            <th class="p-6 text-sm font-semibold uppercase tracking-wider">Garaje / Extras</th>
+                            <th class="p-6 text-sm font-semibold uppercase tracking-wider">Estado</th>
+                            <th class="p-6 text-sm font-semibold uppercase tracking-wider">Tu Ventaja Competitiva</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-brand-darkcream/60">
+                        <!-- Calvo Sotelo -->
+                        <tr class="hover:bg-white transition-colors">
+                            <td class="p-6">
+                                <p class="font-semibold text-brand-charcoal text-base">Calle Calvo Sotelo</p>
+                                <span class="text-xs text-brand-muted">Santander, Zona Centro</span>
+                            </td>
+                            <td class="p-6 font-bold text-brand-charcoal">590.000 €</td>
+                            <td class="p-6 text-brand-muted">Misma zona aproximada</td>
+                            <td class="p-6 text-red-500 flex items-center space-x-1.5 pt-7">
+                                <i data-lucide="x-circle" class="w-4 h-4"></i>
+                                <span class="text-xs font-semibold">Sin Garaje</span>
+                            </td>
+                            <td class="p-6">Estándar</td>
+                            <td class="p-6 text-brand-muted text-sm">El garaje de tu piso aporta un valor diferencial drástico en el centro.</td>
+                        </tr>
+
+                        <!-- Lara's Property (Highlighted) -->
+                        <tr class="bg-brand-fuchsia/5 border-l-4 border-l-brand-fuchsia hover:bg-brand-fuchsia/10 transition-colors">
+                            <td class="p-6">
+                                <div class="flex items-center space-x-2">
+                                    <p class="font-bold text-brand-charcoal text-base">Jesús de Monasterio, 9 (Lara)</p>
+                                    <span class="bg-brand-fuchsia text-white text-[10px] uppercase font-bold tracking-widest px-2 py-0.5 rounded">Tu Piso</span>
+                                </div>
+                                <span class="text-xs text-brand-muted">Santander, 5ª Planta Dúplex</span>
+                            </td>
+                            <td class="p-6">
+                                <p class="font-bold text-brand-fuchsia text-lg">620.000 €</p>
+                                <span class="text-[11px] text-brand-muted block uppercase font-bold">Valoración Óptima</span>
+                            </td>
+                            <td class="p-6 font-semibold text-brand-charcoal">179 m² <span class="text-xs font-normal text-brand-muted">(Dúplex)</span></td>
+                            <td class="p-6 text-emerald-600 flex items-center space-x-1.5 pt-8">
+                                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                <span class="text-xs font-semibold">Con Garaje e Inv. Premium</span>
+                            </td>
+                            <td class="p-6 font-semibold text-brand-fuchsia">Reformado Excelente</td>
+                            <td class="p-6 text-brand-charcoal font-medium text-sm">Mayor tamaño, distribución en dúplex, plaza de garaje esencial y estado impecable.</td>
+                        </tr>
+
+                        <!-- San Fernando -->
+                        <tr class="hover:bg-white transition-colors">
+                            <td class="p-6">
+                                <p class="font-semibold text-brand-charcoal text-base">Calle San Fernando</p>
+                                <span class="text-xs text-brand-muted">Santander, Zona Comercial</span>
+                            </td>
+                            <td class="p-6 font-bold text-brand-charcoal">672.000 €</td>
+                            <td class="p-6 text-brand-muted">Distribución clásica</td>
+                            <td class="p-6 text-emerald-600 flex items-center space-x-1.5 pt-7">
+                                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                <span class="text-xs font-semibold">Con Garaje</span>
+                            </td>
+                            <td class="p-6">A reformar / Origen</td>
+                            <td class="p-6 text-brand-muted text-sm">Tu vivienda ya reformada evita meses de obras y gastos adicionales al comprador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Mobile-Friendly Cards Comparison -->
+            <div class="grid grid-cols-1 gap-6 md:hidden">
+                <!-- Calvo Sotelo Card -->
+                <div class="bg-white border border-brand-darkcream p-6 rounded-2xl shadow-sm">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h4 class="font-bold text-brand-charcoal">Calle Calvo Sotelo</h4>
+                            <span class="text-xs text-brand-muted">Santander, Centro</span>
+                        </div>
+                        <span class="bg-brand-darkcream text-brand-charcoal px-3 py-1 rounded-full text-xs font-bold">590.000 €</span>
+                    </div>
+                    <ul class="space-y-2 text-xs text-brand-muted mb-4">
+                        <li class="flex items-center text-red-500"><i data-lucide="x-circle" class="w-4 h-4 mr-1.5"></i> Sin plaza de garaje</li>
+                        <li class="flex items-center"><i data-lucide="check-circle-2" class="w-4 h-4 mr-1.5 text-brand-muted"></i> Estado estándar</li>
+                    </ul>
+                    <p class="text-xs bg-brand-darkcream/40 p-3 rounded-lg text-brand-charcoal italic">"Tu piso destaca enormemente gracias a tu plaza de garaje privada."</p>
+                </div>
+
+                <!-- Lara's Property Card (Highlighted) -->
+                <div class="bg-brand-cream border-2 border-brand-fuchsia p-6 rounded-2xl shadow-md relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-brand-fuchsia text-white text-[10px] font-bold uppercase tracking-widest px-4 py-1.5 rounded-bl-xl">
+                        Tu Inmueble
+                    </div>
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h4 class="font-bold text-brand-charcoal text-lg">Jesús de Monasterio, 9</h4>
+                            <span class="text-xs text-brand-fuchsia font-semibold uppercase">Duplex 179m²</span>
+                        </div>
+                        <span class="bg-brand-fuchsia text-white px-3 py-1 rounded-full text-xs font-bold">620.000 €</span>
+                    </div>
+                    <ul class="space-y-2 text-xs text-brand-charcoal mb-4 font-medium">
+                        <li class="flex items-center text-emerald-600"><i data-lucide="check-circle-2" class="w-4 h-4 mr-1.5"></i> Con Garaje Privado</li>
+                        <li class="flex items-center text-emerald-600"><i data-lucide="check-circle-2" class="w-4 h-4 mr-1.5"></i> Totalmente Reformado</li>
+                        <li class="flex items-center text-emerald-600"><i data-lucide="check-circle-2" class="w-4 h-4 mr-1.5"></i> Duplex + Ascensor en 5ª Planta</li>
+                    </ul>
+                    <p class="text-xs bg-brand-fuchsia/10 p-3 rounded-lg text-brand-charcoal font-semibold">"El equilibrio perfecto: listo para entrar a vivir y con garaje."</p>
+                </div>
+
+                <!-- San Fernando Card -->
+                <div class="bg-white border border-brand-darkcream p-6 rounded-2xl shadow-sm">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h4 class="font-bold text-brand-charcoal">Calle San Fernando</h4>
+                            <span class="text-xs text-brand-muted">Santander</span>
+                        </div>
+                        <span class="bg-brand-darkcream text-brand-charcoal px-3 py-1 rounded-full text-xs font-bold">672.000 €</span>
+                    </div>
+                    <ul class="space-y-2 text-xs text-brand-muted mb-4">
+                        <li class="flex items-center"><i data-lucide="check-circle-2" class="w-4 h-4 mr-1.5 text-emerald-600"></i> Con garaje</li>
+                        <li class="flex items-center text-red-500"><i data-lucide="x-circle" class="w-4 h-4 mr-1.5"></i> Requiere reforma integral</li>
+                    </ul>
+                    <p class="text-xs bg-brand-darkcream/40 p-3 rounded-lg text-brand-charcoal italic">"Tu piso ya reformado ahorra costes imprevistos y dolor de cabeza al cliente."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: HORQUILLA DE VALORACIÓN (Interactive Widget) -->
+    <section id="valoracion" class="py-24 px-6 md:px-12 bg-brand-cream border-t border-b border-brand-darkcream">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-widest font-bold text-brand-fuchsia">Análisis de Valor Exclusivo</span>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-brand-charcoal">La Horquilla de Valoración</h2>
+                <p class="text-brand-muted font-light">
+                    Basándonos en la exclusividad, los metros cuadrados y la escasez de plazas de garaje en el centro de Santander, proyectamos el escenario ideal para Lara.
+                </p>
+            </div>
+
+            <!-- Custom Visualization of Pricing -->
+            <div class="bg-white p-8 md:p-12 rounded-3xl border border-brand-darkcream shadow-xl space-y-12">
+                <!-- Three Values Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Min Price -->
+                    <div class="p-6 rounded-2xl border border-brand-darkcream/60 bg-brand-cream/30 text-center hover:scale-105 transition-transform duration-300">
+                        <span class="text-xs uppercase tracking-wider text-brand-muted block mb-2">Mínimo Aproximado</span>
+                        <h3 class="text-3xl font-serif font-semibold text-brand-charcoal">571.000 €</h3>
+                        <p class="text-xs text-brand-muted mt-2">Umbral de liquidación rápida.</p>
+                    </div>
+
+                    <!-- Optimal Price (Highlighted) -->
+                    <div class="p-6 rounded-2xl border-2 border-brand-fuchsia bg-brand-fuchsia/5 text-center relative hover:scale-105 transition-transform duration-300">
+                        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-brand-fuchsia text-white text-[10px] font-bold uppercase tracking-widest px-4 py-1 rounded-full">
+                            Precio Objetivo Barrio
+                        </div>
+                        <span class="text-xs uppercase tracking-wider text-brand-fuchsia block mb-2 mt-1">Valor Óptimo</span>
+                        <h3 class="text-4xl font-serif font-extrabold text-brand-fuchsia">620.000 €</h3>
+                        <p class="text-xs text-brand-charcoal font-semibold mt-2">Máximo beneficio con venta ágil.</p>
+                    </div>
+
+                    <!-- Max Price -->
+                    <div class="p-6 rounded-2xl border border-brand-darkcream/60 bg-brand-cream/30 text-center hover:scale-105 transition-transform duration-300">
+                        <span class="text-xs uppercase tracking-wider text-brand-muted block mb-2">Máximo Teórico</span>
+                        <h3 class="text-3xl font-serif font-semibold text-brand-charcoal">635.000 €</h3>
+                        <p class="text-xs text-brand-muted mt-2">Estrategia Premium de alta negociación.</p>
+                    </div>
+                </div>
+
+                <!-- Graphical Progress Bar/Slider -->
+                <div class="space-y-4">
+                    <div class="flex justify-between text-xs font-bold text-brand-muted uppercase">
+                        <span>Escenario Conservador</span>
+                        <span class="text-brand-fuchsia">Escenario de Venta Óptimo</span>
+                        <span>Límite de Mercado</span>
+                    </div>
+                    <!-- Range Line Representation -->
+                    <div class="relative w-full h-4 bg-brand-darkcream rounded-full overflow-hidden">
+                        <!-- Progress color area -->
+                        <div class="absolute left-[15%] right-[10%] h-full bg-gradient-to-r from-brand-fuchsia/40 via-brand-fuchsia to-brand-charcoal/40 rounded-full"></div>
+                        <!-- Marker indicators -->
+                        <div class="absolute left-[15%] top-1/2 -translate-y-1/2 w-4 h-4 bg-white border-2 border-brand-charcoal rounded-full"></div>
+                        <div class="absolute left-[65%] top-1/2 -translate-y-1/2 w-6 h-6 bg-brand-fuchsia border-2 border-white rounded-full shadow shadow-brand-fuchsia/50 animate-pulse"></div>
+                        <div class="absolute right-[10%] top-1/2 -translate-y-1/2 w-4 h-4 bg-white border-2 border-brand-charcoal rounded-full"></div>
+                    </div>
+                    <div class="flex justify-between text-xs text-brand-muted">
+                        <span>571.000 €</span>
+                        <span class="font-bold text-brand-fuchsia">620.000 € (Objetivo de Plan de Marketing)</span>
+                        <span>635.000 €</span>
+                    </div>
+                </div>
+
+                <div class="bg-brand-cream/50 p-6 rounded-2xl border border-brand-darkcream flex items-start space-x-4">
+                    <div class="p-3 bg-brand-fuchsia/10 text-brand-fuchsia rounded-xl">
+                        <i data-lucide="info" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-brand-charcoal text-sm mb-1">¿Cómo alcanzaremos el Precio Óptimo de 620.000€ con Barrio Inmobiliaria?</h4>
+                        <p class="text-xs text-brand-muted leading-relaxed">
+                            No bajaremos el valor. Mediante marketing de hiper-impacto emocional, reportaje fotográfico de nivel editorial, home staging virtual si fuese necesario, y posicionamiento en buscadores internacionales, captaremos al comprador idóneo dispuesto a pagar el valor real de tu propiedad sin regateos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: ROADMAP DE VENTA (Interactive Timeline) -->
+    <section id="roadmap" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-20 space-y-4">
+                <span class="text-xs uppercase tracking-widest font-bold text-brand-fuchsia">Plan de Acción Temporal</span>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-brand-charcoal">Tu Roadmap de Venta Exclusiva</h2>
+                <p class="text-brand-muted font-light">
+                    Un proceso ágil, organizado e impecable diseñado en 5 hitos para vender tu vivienda con máxima tranquilidad y cero complicaciones junto a Barrio.
+                </p>
+            </div>
+
+            <!-- Custom Horizontal Roadmap for Large screens / Vertical for Mobile -->
+            <div class="relative">
+                <!-- Connection Line (Desktop) -->
+                <div class="hidden lg:block absolute top-[44px] left-[10%] right-[10%] h-0.5 bg-brand-darkcream z-0"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 relative z-10">
+                    <!-- Step 1 -->
+                    <div class="bg-brand-cream hover:bg-white p-6 rounded-2xl border border-brand-darkcream hover:border-brand-fuchsia/40 transition-all duration-300 shadow-sm hover:shadow-lg space-y-4 group">
+                        <div class="flex lg:flex-col justify-between items-center lg:items-start space-y-0 lg:space-y-4">
+                            <span class="w-12 h-12 rounded-full bg-brand-charcoal text-white flex items-center justify-center font-bold text-lg group-hover:bg-brand-fuchsia transition-colors duration-300">
+                                01
+                            </span>
+                            <span class="bg-brand-fuchsia/10 text-brand-fuchsia px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest">Listo</span>
+                        </div>
+                        <h4 class="font-bold text-brand-charcoal text-lg">Valoración Científica</h4>
+                        <p class="text-xs text-brand-muted leading-relaxed">
+                            Estudio exhaustivo del mercado de Santander. Fijación del precio objetivo de 620.000€ y diseño de la estrategia de salida.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-brand-cream hover:bg-white p-6 rounded-2xl border border-brand-darkcream hover:border-brand-fuchsia/40 transition-all duration-300 shadow-sm hover:shadow-lg space-y-4 group">
+                        <div class="flex lg:flex-col justify-between items-center lg:items-start space-y-0 lg:space-y-4">
+                            <span class="w-12 h-12 rounded-full bg-brand-charcoal text-white flex items-center justify-center font-bold text-lg group-hover:bg-brand-fuchsia transition-colors duration-300">
+                                02
+                            </span>
+                            <span class="bg-brand-fuchsia text-white px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest">En curso</span>
+                        </div>
+                        <h4 class="font-bold text-brand-charcoal text-lg">Papeleo & Auditoría</h4>
+                        <p class="text-xs text-brand-muted leading-relaxed">
+                            Revisión legal de escrituras, cargas y documentación registral del dúplex para garantizar una venta ágil y sin sorpresas de última hora.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-brand-cream hover:bg-white p-6 rounded-2xl border border-brand-darkcream hover:border-brand-fuchsia/40 transition-all duration-300 shadow-sm hover:shadow-lg space-y-4 group">
+                        <div class="flex lg:flex-col justify-between items-center lg:items-start space-y-0 lg:space-y-4">
+                            <span class="w-12 h-12 rounded-full bg-brand-charcoal text-white flex items-center justify-center font-bold text-lg group-hover:bg-brand-fuchsia transition-colors duration-300">
+                                03
+                            </span>
+                            <span class="bg-brand-charcoal/10 text-brand-charcoal px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest">Planificado</span>
+                        </div>
+                        <h4 class="font-bold text-brand-charcoal text-lg">Marketing Premium</h4>
+                        <p class="text-xs text-brand-muted leading-relaxed">
+                            Reportaje multimedia, vídeo cinemático del dúplex y catálogo digital específico. Tu casa mostrada como una obra de arte.
+                        </p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-brand-cream hover:bg-white p-6 rounded-2xl border border-brand-darkcream hover:border-brand-fuchsia/40 transition-all duration-300 shadow-sm hover:shadow-lg space-y-4 group">
+                        <div class="flex lg:flex-col justify-between items-center lg:items-start space-y-0 lg:space-y-4">
+                            <span class="w-12 h-12 rounded-full bg-brand-charcoal text-white flex items-center justify-center font-bold text-lg group-hover:bg-brand-fuchsia transition-colors duration-300">
+                                04
+                            </span>
+                            <span class="bg-brand-charcoal/10 text-brand-charcoal px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest">Planificado</span>
+                        </div>
+                        <h4 class="font-bold text-brand-charcoal text-lg">Lanzamiento Privado</h4>
+                        <p class="text-xs text-brand-muted leading-relaxed">
+                            Presentación del inmueble a nuestra base de inversores VIP, Red Afilia y redes de compradores calificados en Santander y Madrid.
+                        </p>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="bg-brand-cream hover:bg-white p-6 rounded-2xl border border-brand-darkcream hover:border-brand-fuchsia/40 transition-all duration-300 shadow-sm hover:shadow-lg space-y-4 group">
+                        <div class="flex lg:flex-col justify-between items-center lg:items-start space-y-0 lg:space-y-4">
+                            <span class="w-12 h-12 rounded-full bg-brand-charcoal text-white flex items-center justify-center font-bold text-lg group-hover:bg-brand-fuchsia transition-colors duration-300">
+                                05
+                            </span>
+                            <span class="bg-brand-charcoal/10 text-brand-charcoal px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest">Cierre</span>
+                        </div>
+                        <h4 class="font-bold text-brand-charcoal text-lg">Cierre Elegante</h4>
+                        <p class="text-xs text-brand-muted leading-relaxed">
+                            Negociación final de términos, firma de contrato de compraventa y acompañamiento integral en la Notaría para tu total paz mental.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: MARKETING INVISIBLE -->
+    <section class="py-24 px-6 md:px-12 bg-brand-charcoal text-white relative overflow-hidden">
+        <!-- Abstract subtle glow vectors -->
+        <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-brand-fuchsia/10 filter blur-3xl"></div>
+        <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-brand-fuchsia/10 filter blur-3xl"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-20 space-y-4">
+                <span class="text-xs uppercase tracking-widest font-bold text-brand-fuchsia">Estrategia Invisible</span>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold">Marketing Invisible y Filtro de Seguridad</h2>
+                <p class="text-gray-400 font-light text-sm">
+                    No todos los que preguntan pueden permitirse una joya de 179 m² en el centro de Santander. Vendemos tu vivienda protegiendo tu privacidad y optimizando tu valioso tiempo.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Red Afilia Block -->
+                <div class="bg-white/5 border border-white/10 p-8 md:p-12 rounded-3xl backdrop-blur-md flex flex-col justify-between space-y-8 hover:border-brand-fuchsia/40 transition-colors duration-300">
+                    <div class="space-y-6">
+                        <div class="w-16 h-16 rounded-2xl bg-brand-fuchsia/20 text-brand-fuchsia flex items-center justify-center">
+                            <i data-lucide="users-2" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-semibold">El Gran Poder de la Red Afilia</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed font-light">
+                            Al confiar la venta a Barrio Inmobiliaria, tu dúplex se comparte instantáneamente y bajo nuestra estricta supervisión con más de 100 agencias de alta reputación unificadas en la zona de Cantabria. Multiplicamos la visibilidad ante los mejores compradores locales sin que tengas que lidiar con decenas de interlocutores. Un único asesor de confianza, toda la fuerza del mercado a tu disposición.
+                        </p>
+                    </div>
+                    <ul class="space-y-3 pt-4 text-xs text-gray-300 font-medium">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand-fuchsia"></i> Mayor red inmobiliaria de Cantabria (Red Afilia)</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand-fuchsia"></i> Colaboración unificada sin duplicar anuncios molestos</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand-fuchsia"></i> Acceso a carteras de inversores privados</li>
+                    </ul>
+                </div>
+
+                <!-- Solvency Filter Block -->
+                <div class="bg-white/5 border border-white/10 p-8 md:p-12 rounded-3xl backdrop-blur-md flex flex-col justify-between space-y-8 hover:border-brand-fuchsia/40 transition-colors duration-300">
+                    <div class="space-y-6">
+                        <div class="w-16 h-16 rounded-2xl bg-brand-fuchsia/20 text-brand-fuchsia flex items-center justify-center">
+                            <i data-lucide="shield-check" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-semibold">Filtro de Solvencia Absoluta</h3>
+                        <p class="text-sm text-gray-300 leading-relaxed font-light">
+                            Protegemos la intimidad de tu hogar. No permitimos "turismo inmobiliario". Antes de agendar cualquier visita a tu dúplex en Jesús de Monasterio, realizamos un exhaustivo análisis financiero previo a los potenciales compradores. Nos aseguramos de que dispongan de la liquidez o viabilidad hipotecaria óptima para adquirir una propiedad en este rango de valor de lujo.
+                        </p>
+                    </div>
+                    <ul class="space-y-3 pt-4 text-xs text-gray-300 font-medium">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand-fuchsia"></i> Cero visitas de curiosos o inactivos</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand-fuchsia"></i> Verificación previa financiera rigurosa</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand-fuchsia"></i> Respeto máximo a tu intimidad y tus horarios</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: CONTACT & PHYSICAL DIGITAL VISITING CARD -->
+    <section id="contacto" class="py-24 px-6 md:px-12 bg-brand-cream text-brand-charcoal">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left text block -->
+            <div class="lg:col-span-5 space-y-6 text-left">
+                <span class="text-xs uppercase tracking-widest font-bold text-brand-fuchsia">Tu Asesora Personal</span>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-brand-charcoal leading-tight">¿Damos luz verde a tu Plan de Venta, Lara?</h2>
+                <p class="text-brand-muted font-light text-sm md:text-base leading-relaxed">
+                    Soy Elisa Mateo, tu agente de confianza en Barrio Inmobiliaria. Estoy a tu completa disposición para coordinar los detalles del reportaje fotográfico Premium, realizar la auditoría documental e iniciar con éxito esta andadura.
+                </p>
+                <div class="p-4 bg-brand-darkcream/40 rounded-xl border border-brand-darkcream/60 inline-flex items-center space-x-3">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
+                    <p class="text-xs font-semibold text-brand-charcoal">Disponible para resolver dudas hoy mismo</p>
+                </div>
+            </div>
+
+            <!-- Right Side: Beautifully Displayed Actual Business Card Image -->
+            <div class="lg:col-span-7 flex flex-col items-center justify-center">
+                <!-- Realistic Business Card Wrapper -->
+                <div class="w-full max-w-lg bg-white rounded-2xl border border-brand-darkcream business-card-shadow overflow-hidden transition-all duration-300 hover:scale-[101%] bg-gradient-to-br from-white to-brand-cream/20">
+                    
+                    <!-- Decorative Top Branding Line -->
+                    <div class="h-1.5 bg-gradient-to-r from-brand-fuchsia via-brand-lime to-brand-fuchsia"></div>
+                    
+                    <!-- Embedding the physical Card Image dynamically -->
+                    <div class="p-2 sm:p-4 bg-white flex items-center justify-center">
+                        <img src="WhatsApp Image 2026-04-13 at 13.45.24 (2).jpeg" 
+                             alt="Tarjeta Oficial de Visita - Elisa Mateo Barrio Inmobiliaria" 
+                             class="w-full h-auto rounded-lg shadow-sm border border-brand-darkcream/50">
+                    </div>
+
+                    <!-- Direct Interactive Action Buttons Directly Aligned with the Card Details -->
+                    <div class="p-6 bg-brand-cream/40 border-t border-brand-darkcream flex flex-col gap-4">
+                        <div class="grid grid-cols-2 gap-3">
+                            <a href="tel:+34627443459" class="bg-brand-charcoal text-white hover:bg-brand-charcoal/90 transition-all duration-300 px-4 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center space-x-2">
+                                <i data-lucide="phone" class="w-4 h-4 text-brand-lime"></i>
+                                <span>Llamar Directo</span>
+                            </a>
+                            <a href="mailto:elisa@inmobarrio.com?subject=Aprobar%20Plan%20de%20Venta%20Lara" class="bg-white text-brand-charcoal border border-brand-darkcream hover:bg-brand-cream transition-all duration-300 px-4 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center space-x-2">
+                                <i data-lucide="mail" class="w-4 h-4 text-brand-fuchsia"></i>
+                                <span>Enviar Email</span>
+                            </a>
+                        </div>
+                        
+                        <div id="statusBox" class="pt-2">
+                            <button onclick="approvePlan()" id="btnApprove" class="bg-brand-fuchsia text-white hover:bg-brand-fuchsia/90 transition-all duration-300 px-6 py-4 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center space-x-2 fuchsia-glow w-full">
+                                <i data-lucide="check" class="w-4 h-4"></i>
+                                <span>Aprobar Plan de Venta en Santander</span>
+                            </button>
+                        </div>
+
+                        <!-- Custom Success Message (Simulated Approval) -->
+                        <div id="successMessage" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-800 p-6 rounded-xl text-center space-y-2">
+                            <i data-lucide="party-popper" class="w-8 h-8 text-emerald-600 mx-auto"></i>
+                            <h4 class="font-bold text-base">¡Plan Confirmado Exitosamente, Lara!</h4>
+                            <p class="text-xs">
+                                Recibido con éxito. Elisa se pondrá en contacto contigo de inmediato para coordinar el reportaje fotográfico Premium del dúplex en Jesús de Monasterio, 9. ¡Gracias por confiar en Barrio Inmobiliaria!
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-charcoal text-gray-500 text-xs py-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-3">
+                <span class="text-xl font-black text-brand-fuchsia">B</span>
+                <span class="text-[10px] text-gray-400 font-semibold tracking-wider uppercase">BARRIO INMOBILIARIA © 2026</span>
+            </div>
+            <p>Juan de Herrera 3, Santander. Teléfono: 627 443 459 - Venta premium de inmuebles desde 1997.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-brand-fuchsia transition-colors">Aviso Legal</a>
+                <a href="#" class="hover:text-brand-fuchsia transition-colors">Política de Privacidad</a>
+                <a href="#" class="hover:text-brand-fuchsia transition-colors">Red Afilia Cantabria</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Javascript Logic -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        function approvePlan() {
+            // Update UI elements smoothly
+            const statusBox = document.getElementById('statusBox');
+            const successMessage = document.getElementById('successMessage');
+
+            statusBox.classList.add('hidden');
+            successMessage.classList.remove('hidden');
+            
+            // Scroll automatically to success message
+            successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+</body>
+</html>
